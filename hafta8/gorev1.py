@@ -4,3 +4,7 @@
 # Zorluk: Kolay
 
 # Öğrenciden istenen: Kullanıcıdan yakıt miktarını al. Yakıt 10 veya üzerindeyse kalkışa izin ver, değilse yakıtın yetersiz olduğunu belirt.
+
+# ⭐ Bonus – Kritik Yakıt Uyarısı
+
+# Yakıt 5'in altındaysa ayrı bir kritik uyarı göste
