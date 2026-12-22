@@ -8,6 +8,15 @@
 # Kredi en az 10.
 
 def gorev_kontrol(yakit,zirh,kredi):
+    if yakit >= 5 and zirh >= 30 and kredi >= 10:
+        return "Kalkışa Hazırsın."
+    else:
+        return "Kalkış için gerekli ekipmanlara sahip değilsin."
 
 
 yakit = int(input("Yakıt Bilgisi: "))
+zirh = int(input("Zırh Bilgisi: "))
+kredi = int(input("Kredi Bilgisi: "))
+
+
+print(gorev_kontrol(yakit,zirh,kredi))
