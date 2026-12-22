@@ -1,4 +1,4 @@
-# GÖREV 2 | Uzay Görevi Kontrol Paneli (15 dk)
+# GÖREV 4 | Uzay Görevi Kontrol Paneli (15 dk)
 
 # İstenen: Oyuncudan yakıt, zırh ve kredi değerlerini al. Fonksiyonla göreve hazır olup olmadığını kontrol et.
 
