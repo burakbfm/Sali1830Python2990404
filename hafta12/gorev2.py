@@ -8,3 +8,5 @@
 # - Uçuş listesini parametre alsın.
 # - for döngüsüyle listedeki süreleri toplasın.
 # - Toplamı return ile döndürsün.
+
+ucuslar = [12,18,25,15]
