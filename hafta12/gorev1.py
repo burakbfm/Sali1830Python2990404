@@ -9,3 +9,12 @@
 # - Kullanıcıdan yeni uçuş süresi al.
 # - Bu süreyi listeye ekle.
 # - Son listeyi ve toplam uçuş sayısını göster.
+
+ucuslar = [12, 18]
+
+yeni_ucus = int(input("Yeni Uçuş Süresini Giriniz: "))
+
+ucuslar.append(yeni_ucus)
+
+print("Uçuş Süreleri:" , ucuslar)
+print("Toplam Uçuş Sayısı:" , len(ucuslar))
